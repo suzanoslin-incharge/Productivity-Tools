@@ -43,10 +43,9 @@ Do not put open questions, follow-up items or waiting-on lines in the file. They
 
 1. **Read first.** Read the whole pickup file and list its items before changing anything.
 2. **Review the day.** Use this session. If there were other sessions, use files in `$ACCT_MYNOTES` changed today. For the journal's meetings, search today's calendar, Teams and mail with the Microsoft 365 connector (read only); use only what you find. Do not guess. Do not use this search to add pickup items.
-3. **Propose in one short message, showing only the changes:**
+3. **Propose in one short message.** Show the whole pickup list as it will be written (standing rule from Suzan, 2026-11-20), so she can edit it before anything is written. Then show the other changes:
    - The journal entry for today (format below).
-   - The new "Where we left off".
-   - Pickup changes: open loops moved out of Next up and Outstanding (see "Open loops are never to-dos"); finished items removed; unfinished Next up items moved to Outstanding; new Next up items; the Next up heading set to the next working day.
+   - **The full new pickup list, as it will be saved:** "Where we left off" in full, every "Next up" item and every "Outstanding" item (with its list entries, name and date, and its links), in the order and wording of the file. Do not show only the changes. Mark each changed or new item with "(new)", "(moved)" or "(changed)" so she can spot it. Then list what changed: open loops moved out of Next up and Outstanding (see "Open loops are never to-dos"); finished items removed; unfinished Next up items moved to Outstanding; new Next up items; the Next up heading set to the next working day. The Context for Claude section stays out of the display; show only its changed lines (below). Tell her to edit anything, and that "yes" writes it as shown. Write her edits exactly as given.
    - Context for Claude: the lines that change.
    - Production files to publish: run steps 1 to 3 of the `publish-files` skill and show its short list here (nothing if no file changed). Suzan can say "skip publishing tonight".
    - **Fridays only, tidy the questions:** run steps 1 and 2 of Tidy (section 6 of `kb-answer-questions`) read-only and show the short table here: duplicates to merge, questions that could be closed by looking at a file, bundled questions, and empty Context cells. Say "nothing to tidy" if there are none. Suzan can say "skip the tidy tonight".
