@@ -14,6 +14,8 @@ Does four things, nothing else (six on Fridays):
 5. **Fridays only:** tidies the open questions (the Tidy mode of the `kb-answer-questions` skill). Check the day with `date +%u`; 5 means Friday.
 6. **Fridays only:** writes the freshness report for Suzan to review on Monday morning (section "Friday freshness report" below).
 
+**Second run on the same day (2026-11-30):** if today's `JOURNAL.md` entry already exists, update that entry with the new work and never add a second entry for the date. Roll the pickup file from both sessions: keep Where we left off context from the earlier run unless it is finished, and do not move Next up items to Outstanding a second time.
+
 Both files are in `$ACCT_MYNOTES/TRACKERS`. No tracker or article changes (except the Friday tidy of the open questions workbook and the Friday update of linked documents), no loose-ends report. Keep it fast: one short proposal, one "yes".
 
 ## The pickup file
@@ -62,10 +64,10 @@ Do not put open questions, follow-up items or waiting-on lines in the file. They
 The linked-document step (section 3) updates articles; sections 1 and 2 are read-only, and nothing in the trackers changes. Suzan reads the report on Monday morning, not on Friday night. Write it to `$ACCT_MYNOTES/Productivity/Freshness-Report_yyyy-mm-dd.md` (the Friday's date), as a short plain-English markdown file with three sections. Under each section, say "Nothing to report" if it is empty. Write it as Suzan would to a colleague; never mention Claude, AI or the tools used. Dates are yyyy-mm-dd.
 
 1. **Articles not updated in 6 weeks.** Read the `Last updated` line of every article in `$KB_ROOT/02_Knowledge-Articles` (skip `_Superseded-Archived`). List the ones more than 42 days old: title, last updated date, days since, and the article's status. Oldest first.
-2. **Open questions with no movement in 30 days.** The Open sheet has no "last touched" column, so use the `Raised` date: list questions raised more than 30 days ago that are still open, grouped by `Batch`, with the ID, the question and who may know. Say that "no movement" means still open since it was raised.
+2. **Open questions with no movement in 3 months (changed 2026-11-30).** The Open sheet has no "last touched" column, so use the `Raised` date: list only questions raised 3 months (90 days) ago or longer that are still open, grouped by `Batch`, with the ID, the question and who may know. Say that "no movement" means still open since it was raised.
 3. **Linked documents.** For each linked source, look up the original by its recorded Item ID with the Microsoft 365 connector and compare its last-modified date with the recorded date. Never use the file date of a synced copy on the Mac.
    - **Newer:** compare the new text with the article(s) and apply changed facts and new knowledge (steps 4 to 6 of `kb-update-linked-docs`: Last updated, one Change Log line, source record and catalog dates). The original's latest version always wins: remove what it no longer has, and where it is unclear use the newer wording. No audit trail beyond one Change Log line. Do not edit the open questions workbook; list new questions in the report.
-   - **Not found by ID:** list it in one line as "not connected" and do nothing else. Do not guess from a local date, and do not search for a match.
+   - **Not found by ID (2026-11-30):** the connector cannot read personal OneDrive files, so first look for the local copy named in the catalog's Location column (a path under `$ACCT_MYNOTES`, or the synced Inchargefiles library in `~/Library/CloudStorage/OneDrive-InChargeService/`). If the file is there, compare its modified date with the recorded date. Same date: nothing to report. Later date: treat it as Newer (update the article and records as above). Only when the local copy is also missing, list it in one line as "not connected" and do nothing else. Do not search for other matches.
    - **Not newer:** nothing to report.
    In the report: sources updated (articles and the key changes), new questions, and sources not connected.
 

@@ -25,6 +25,11 @@ KB layout and the article/source formats are defined in
 2. **Check dates.** For each linked source, look up the original by its
    recorded `Item ID` using the Microsoft 365 connector and read its current
    last-modified date and address. Compare with the recorded date.
+   - **Not found by ID, local copy (2026-11-30).** The connector cannot read
+     personal OneDrive files. Before searching SharePoint, look for the local
+     copy named in the catalog's Location column (a path under `$ACCT_MYNOTES`
+     or the synced Inchargefiles library). If found, compare its modified date
+     with the recorded date: same means `unchanged`, later means `changed`.
    - **Not found by ID (moved or re-created).** Search SharePoint by the
      recorded `Original file name`, narrowed by any location the user gave
      ("I moved everything to the Accounting-Internal site"). Compare the
