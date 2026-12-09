@@ -194,8 +194,8 @@ Show the change first if it touches an article.
 ## 6. Tidy: "tidy the questions", "find duplicates"
 
 1. Re-sort the Open sheet by `Batch` (in the order the batches first appear), then ID. Keep IDs, text and links; rebuild hyperlinks after the sort.
-2. Read every open question and its Context. List, in one short table: **duplicates** (same question; keep the clearer one, move useful context into it, retire the other as `Retired: duplicate of Qxxx`), **related** (leave both rows), **close without asking** (answerable by looking at a file), **bundled** (split only when different people would answer each part, otherwise trim to the main ask) and **empty Context**.
-3. Merge only true duplicates. Never fold two different questions into one.
+2. Read every open question and its Context. List, in one short table: **duplicates** (same question; keep the clearer one, move useful context into it, retire the other as `Retired: duplicate of Qxxx`), **overlapping** (merge as in step 3) and **related** (leave both rows only when the answers are independent), **close without asking** (answerable by looking at a file), **bundled** (split only when different people would answer each part, otherwise trim to the main ask) and **empty Context**.
+3. Merge duplicates and overlapping questions: when two questions would get the same answer from the same person, or cover one decision (who does it, what triggers it, who is told), keep one question and put the rest in its Context. Keep separate only when different people must answer or one answer does not depend on the other (Suzan, 2026-12-08).
 4. Show the table and write only what is approved. Retired rows move to Answered with `Answered by` = the user and the date.
 
 ## Adding new questions
@@ -209,4 +209,4 @@ is written to stand alone: it names the system or process, says what is known
 and what is not, and does not depend on the surrounding text ("The note says
 'lots to be worked out'" is not a question) and has a `Context` cell written with it. If you add a question here by
 hand-off ("add a question for Carrie about ..."), also add it to the article's
-Open Questions section after approval. Every new question gets a `Batch`, and the workbook is searched first for a duplicate (see kb-article-builder, Open questions).
+Open Questions section after approval. Every new question gets a `Batch`. Before adding, search the Open sheet for the same topic (process, system, field or person); if one covers it, extend that question instead of adding one. One question per topic: who does it, what triggers it and who is told belong together. Split only when different people must answer. The proposal says which existing questions were checked or merged (Suzan, 2026-12-08; see kb-article-builder, Open questions).

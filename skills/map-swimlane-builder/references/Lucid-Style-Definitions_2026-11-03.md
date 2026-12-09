@@ -7,7 +7,8 @@ Template name: Finalized Template Rules. The same rules, in importable form, are
 | Field | Values |
 | --- | --- |
 | ShapeType | Start, Final, Manual, Manual Review, Automated, System Decision, Storage |
-| LineType | Main Flow, Exception Path, Loop Back |
+| Type (lines; replaces LineType, 2026-12-08) | Flow, Exception, Hand-off, Return |
+| Tag (shapes, added 2026-12-08) | A new data field on every shape. Empty for now; defined so it can be used later |
 | Status | Confirmed, Unconfirmed, TBD |
 
 ## Status meaning
@@ -40,11 +41,12 @@ A decision is not drawn as a diamond. Manual Review looks like Manual, and Syste
 
 ## Connectors (all #4c535d, 3 px)
 
-| LineType | Line |
+| Type | Line |
 | --- | --- |
-| Main Flow | solid |
-| Exception Path | dashed |
-| Loop Back | dashed (looks the same as Exception Path) |
+| Flow | solid (was Main Flow). The default: every line is Flow unless it is one of the others |
+| Exception | dashed (was Exception Path) |
+| Hand-off | a normal arrow that crosses from one swim lane to another, for a handover marked Stuck = Yes in the map's Handovers and waits sheet. Never within one lane. Line look set in the Lucid template (2026-12-08) |
+| Return | back to an earlier step (was Loop Back); line look set in the Lucid template (2026-12-08) |
 
 ## Swim lanes
 
