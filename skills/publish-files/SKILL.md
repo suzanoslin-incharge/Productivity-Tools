@@ -21,7 +21,9 @@ Anything copied there is visible to the Accounting team, so **nothing is copied 
 
 **What is published (Suzan, 2026-11-02): the SIPOC and the flow picture (PNG) only.** Swim-lane masters (xlsx) and Lucid import files (csv) stay in Accounting-MyNotes and are never put on the list or in SharePoint. A flow with no PNG yet is published with its SIPOC alone; do not create a PNG or ask for one. On 2026-11-02 the 14 master and CSV files were removed from the Automation folder (backup: `$ACCT_MYNOTES/_Superseded/Production-Removed_2026-11-02/`) and their rows were taken off the list.
 
-Suzan decides which files are production. A new file goes on the list only when she says so. If `$ACCT_AUTO` is not set in the shell, use `$ACCT_INTERNAL/Automation`. A folder that does not exist is reported, never created.
+**Folder structure (Suzan, 2026-12-14): the Automation folder mirrors `$ACCT_MYNOTES`.** A file's SharePoint folder is `$ACCT_AUTO/` plus the folder of its local file. For example `Sales/PayFabric_Renewals/X_2026-12-07.xlsx` publishes to `$ACCT_AUTO/Sales/PayFabric_Renewals/X.xlsx`, and `Integration-Documentation/Y.docx` to `$ACCT_AUTO/Integration-Documentation/Y.docx`. When you add a row, set the SharePoint folder this way and create the matching folder under `$ACCT_AUTO` if it is missing. When Suzan moves a local file to another folder, move the published copy to match (move it, so SharePoint keeps its history) and update both paths in the list. On 2026-12-14 the PayFabric files moved from `Order-to-Cash/PayFabric_Renewals` to `Sales/PayFabric_Renewals`, and the Jira review files from `SalesForce_JIRA_Analysis` to `Sales/SalesForce_JIRA_Analysis`; the old folders were left empty.
+
+Suzan decides which files are production. A new file goes on the list only when she says so. If `$ACCT_AUTO` is not set in the shell, use `$ACCT_INTERNAL/Automation`.
 
 ## Steps
 
@@ -44,7 +46,7 @@ Suzan decides which files are production. A new file goes on the list only when 
 
 ## Rules
 
-- Never rename, move or delete anything in a listed SharePoint folder other than overwriting a listed file with its new version.
+- Never rename, move or delete anything in a listed SharePoint folder other than overwriting a listed file with its new version, or moving a listed file to keep the mirror (above). Never delete a folder, even an empty one, without asking.
 - Do not publish drafts or files Suzan has not put on the list.
 - Names in the SharePoint folder have no dates. Dated copies stay in Accounting-MyNotes.
 - Do not mention Claude, AI or the tools used in any file or in the list.
