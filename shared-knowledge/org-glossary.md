@@ -1,6 +1,7 @@
 # InCharge Org Glossary (shared knowledge)
 
 Seed version, pulled from the Accounting knowledge base on 2026-09-28.
+Updated 2026-12-09: added BoltData (Brandon Doan, outsourced Salesforce developer) and iOPEX (staffing agency) as outside partners (Suzan Oslin). Brandon Milano is a different person: an inactive Support Operations contractor in Salesforce, not the developer.
 Updated 2026-12-07: Dennis Carter (Chief Revenue Officer) confirmed in the Microsoft Teams directory profile; added that he approves a renewal with a gross margin below 20% in the proposed PayFabric renewals flow (Suzan Oslin).
 Updated 2026-10-28: added a Sales Enablement row and clarified the Sales Operations row (Miaka Golden's processing role; April Frank reports to Katrina Schurawel). April Frank's title stays as in the roster (Sales Engagement Analyst); a pasted answer called it Sales Enablement Specialist, which was not confirmed.
 Updated 2026-10-20 with the Operations Organization chart (see the section on that chart below). Suzan Oslin gave the chart; it is undated; Suzan Oslin places it in summer 2026 (approximate). Where it differs from the 2026-07-20 roster table, the chart governs.
@@ -192,6 +193,8 @@ People, titles, and the systems each team uses are in the directory below.
 | Branch Operations | Mike Gallagher (Head of Field Ops); De'Ontae Hall (General Manager, West); Francisco Amigon (Service Manager; not on the Operations Organization chart, which shows Chris Gonzalez as Service Manager, West) | ServiceMax; RAMP; Proposed: branch operations systems | Branch operations; service delivery; technician and field coordination | Service; Sales; HSE; Finance; HR |
 | Energy Solutions / Business Development | David Callaghan (Business Development, Lighting & Electrical); Mike Gallagher (Head of Field Ops); Mike Fogerty (Business Development, Solar and Battery) | Salesforce; Proposed: proposal and project tools | Business development; renewable-energy accounts; opportunity development | Sales; Branch Operations; EPC; Engineering; Marketing |
 | Efficient / Lighting Operations | Mike Gallagher (Head of Field Ops); De'Ontae Hall (General Manager, West); Francisco Amigon (Service Manager; not on the Operations Organization chart, which shows Chris Gonzalez as Service Manager, West) | ServiceMax; RAMP; Proposed: branch operations systems | Lighting and electrical field operations; service management; branch coordination | Branch Operations; Field Operations; HSE; Sales; Finance |
+| Outside partner: BoltData | Brandon Doan (Solution Architect; outsourced Salesforce developer) | Salesforce; ServiceMax | Salesforce development and configuration | Salesforce Administration; Service; Sales Operations |
+| Outside partner: iOPEX | Staffing agency InCharge works with a lot. Its staff carry "iOPEX +" in their Salesforce titles. | Salesforce | Staff for Inside Sales, Service and some Accounts Receivable work | Inside Sales; Service; Accounting |
 
 ### Operations Organization chart (given by Suzan Oslin, 2026-10-20; summer 2026, approximate)
 
