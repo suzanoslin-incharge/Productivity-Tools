@@ -11,10 +11,10 @@ Starts the day from `$ACCT_MYNOTES/TRACKERS/DAILY-PICKUP.md`. Read only that fil
 
 1. Read the whole pickup file. Read "Context for Claude" for names and rules. Use it to work; do not show it.
 2. Reply with only these parts, short:
-   - **Where we left off:** show the section as written: each thread with where it stands and where to restart, ending with the first thing to do. Do not shrink it to task names.
+   - **Where we left off:** one short bullet per thread (what it is and where to restart; no question IDs, file lists or history), ending with the first thing to do. If the file's bullets are long, cut each to that size (set 2026-12-17).
    - **Next up:** each item in file order: the title, then one short sentence of context (who asked, why it matters, what is needed). No detail.
    - **Outstanding:** each item in file order, with the count: the title, then one short sentence of context. When an item has a list under it (for example the KB meeting notes and emails not yet processed), show each entry of that list on its own short line (name and date), so Suzan can see which ones. Never cut a list down to its title.
-   Layout to match every time: the three headings in this order, with Outstanding showing the count; Where we left off in full, one bullet per thread, ending with "First thing tomorrow"; Next up and Outstanding as a bold title plus one short sentence; lists under an Outstanding item shown entry by entry. Nothing appears in two sections.
+   Layout to match every time: the three headings in this order, with Outstanding showing the count; Where we left off short, one bullet per thread, ending with "First thing tomorrow"; Next up and Outstanding as a bold title plus one short sentence; lists under an Outstanding item shown entry by entry. Nothing appears in two sections.
    - **Lockbox suggestions:** only when the learnings file has pending suggestions; otherwise leave this part out entirely (no heading, no "none"). After Outstanding. One short line per suggestion: its ID and its text. Then one line: say yes or no for each; a yes writes the rule, a no keeps it quiet until Walter confirms more lines.
    - **Today's calendar:** after Outstanding, today's meetings in time order (Pacific): time and title only. If the calendar cannot be read, say so in one line. Today only; never other days.
 3. Do not list open questions, follow-up items or waiting-on lines. They live in the trackers. Mention them only if Suzan asks.
@@ -23,5 +23,5 @@ Starts the day from `$ACCT_MYNOTES/TRACKERS/DAILY-PICKUP.md`. Read only that fil
 ## Rules
 
 - Where we left off is only for complex work in the middle that needs context to pick back up, including the open loops of those threads (decisions to make, steps to confirm, findings to record, proposals waiting for a yes). Never show a finished item there or under Next up (skip anything marked done, `[x]`), and never repeat in Where we left off something that is also in Next up or Outstanding. If the section has nothing, say "Nothing in the middle."
-- Plain English, no filler. Cut long items to a title plus one short sentence, except Where we left off (show in full) and any list under an Outstanding item (show every entry).
+- Plain English, no filler. Cut long items to a title plus one short sentence, except any list under an Outstanding item (show every entry).
 - Dates are yyyy-mm-dd.
